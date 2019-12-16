@@ -32,19 +32,20 @@ Soundwave is a clone of the popular music sharing site, SoundCloud. This is my f
 ### 6. Search Users (12/27/2019, 1 day)
   + Users can search for other users through text to see that user's profile
 
-### Production ReadMe
+### 7. Production ReadMe 
 
 ** ADDITIONAL FEATURES: ********************************************************
 
 
-### 7. Add playlists (12/28/2019, 2 days)
+### 8. Add playlists (12/28/2019, 2 days)
   + Users can create their own playlists by name and add songs from other's profiles/feed. 
 
-### 8. Follow users (12/30/2019, 2 days)
+### 9. Follow users (12/30/2019, 2 days)
   + Users can follow and be followed by other users
   + Populates a following/followers list with links to click on others profile pages. 
 
-### 9. Stream (12/30/2019, 2 days) 
+### 10. Stream (12/30/2019, 2 days) 
   + Feed of music created by people you follow.
+
 
 
