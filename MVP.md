@@ -18,7 +18,7 @@ Soundwave is a clone of the popular music sharing site, SoundCloud. This is my f
   + Logged in users can import track
   + Added track gets listed on Discover feed 
 
-### 4. Music Player Component (12/22/1019, 2 day)
+### 4. Music Player Component (12/22/1019, 2 days)
   + When user clicks on a track it populates the music player and allows for play, pause, next song, prev song. 
 
 ### 5. Likes (12/24/2019, 2 days)
@@ -37,12 +37,14 @@ Soundwave is a clone of the popular music sharing site, SoundCloud. This is my f
 ** ADDITIONAL FEATURES: ********************************************************
 
 
-### 7. Add playlists (12/28/2019, 1 day)
+### 7. Add playlists (12/28/2019, 2 days)
   + Users can create their own playlists by name and add songs from other's profiles/feed. 
 
-### 8. Follow users (12/29/2019, 1 day)
+### 8. Follow users (12/30/2019, 2 days)
   + Users can follow and be followed by other users
   + Populates a following/followers list with links to click on others profile pages. 
 
-### 9. Stream (12/30/2019) 
+### 9. Stream (12/30/2019, 2 days) 
   + Feed of music created by people you follow.
+
+
