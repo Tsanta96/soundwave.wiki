@@ -7,8 +7,8 @@
 | `username`          | string    | not null, indexed, unique |
 | `email`             | string    | not null, indexed, unique |      
 | `img_url`           | string    |                           |  
-| `followers_user_ids`| array     |                           | 
-| `following_user_ids`| array     |                           | 
+| `followers_user_ids`| array     | *ACCOMPLISH THRU ASSOC*   | 
+| `following_user_ids`| array     | *ACCOMPLISH THRU ASSOC*   | 
 | `password_digest`   | string    | not null                  |
 | `session_token`     | string    | not null, indexed, unique |
 | `created_at`        | datetime  | not null                  |
@@ -27,7 +27,7 @@
 | `title`           | string    | not null                       |
 | `img_url`         | string    |                                |
 | `artist_id`       | integer   | not null, indexed, foreign key |     
-| `album_id`        | string    | not null                       |
+| `album_id`        | integer   | not null                       |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -93,8 +93,6 @@
 + index on `id`
 + index on `author_id`
 + index on `track_id`
-
-
 
 
   
