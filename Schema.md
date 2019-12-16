@@ -26,8 +26,8 @@
 | `id`              | integer   | not null, primary key          |
 | `title`           | string    | not null                       |
 | `img_url`         | string    |                                |
-| `artist_id`       | integer   | not null, indexed, foreign key |     
-| `album_id`        | integer   | not null                       |
+| `artist_id`       | integer   | not null, indexed, foreign key |   
+| `album_id`        | integer   |                                |
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -94,5 +94,9 @@
 + index on `author_id`
 + index on `track_id`
 
+
+
+
+  
 
   
