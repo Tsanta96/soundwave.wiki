@@ -11,7 +11,6 @@
 | `following_user_ids`| array     | *ACCOMPLISH THRU ASSOC*   | 
 | `password_digest`   | string    | not null                  |
 | `session_token`     | string    | not null, indexed, unique |
-
 | `created_at`        | datetime  | not null                  |
 | `updated_at`        | datetime  | not null                  |
 
@@ -29,7 +28,6 @@
 | `img_url`         | string    |                                |
 | `artist_id`       | integer   | not null, indexed, foreign key |   
 | `album_id`        | integer   |                                |
-
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -45,7 +43,6 @@
 | `id`              | integer   | not null, primary key          |
 | `title`           | string    | not null                       |
 | `artist_id`       | integer   | not null, indexed, foreign key | 
-
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
@@ -60,7 +57,6 @@
 | `id`              | integer   | not null, primary key           |
 | `title`           | string    | not null, unique                |  
 | `user_id`         | integer   | not null, indexed, foreign key  | 
-
 | `created_at`      | datetime  | not null                        |
 | `updated_at`      | datetime  | not null                        |   
 
@@ -74,7 +70,7 @@
 |:------------------|:---------:|:--------------------------------|
 | `id`              | integer   | not null, primary key           |
 | `user_id`         | integer   | not null, indexed, foreign key  |
-| `track_id`        | integer   | not null, indexed, foreign key  |         
+| `track_id`        | integer   | not null, indexed, foreign key  |  
 | `created_at`      | datetime  | not null                        |
 | `updated_at`      | datetime  | not null                        |
 
@@ -90,7 +86,7 @@
 | `id`              | integer   | not null, primary key           |
 | `body`            | text      | not null                        |
 | `author_id`       | integer   | not null, indexed, foreign key  |
-| `track_id`        | integer   | not null, indexed, foreign key  |         
+| `track_id`        | integer   | not null, indexed, foreign key  |   
 | `created_at`      | datetime  | not null                        |
 | `updated_at`      | datetime  | not null                        |
 
@@ -101,7 +97,6 @@
 
 
 
-  
 
   
 
