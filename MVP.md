@@ -15,7 +15,6 @@ Soundwave is a clone of the popular music sharing site, SoundCloud. This is my f
   + Logged in users can create (import) tracks 
   + Song CRUD 
   + Added to "your tracks" page for now
-    + We can address Profile later
 
 ### 3. Music Player Component (12/20/1019, 2 days)
   + When user clicks on a track it populates the music player and allows for play, pause, next song, prev song. 
